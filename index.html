@@ -1,0 +1,297 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vitor Vareiro · Identidade, conteúdo e site — Algarve</title>
+<meta name="description" content="Portfólio de Vitor Vareiro, 2027: identidade, conteúdo e sites. Dois casos — KWOON (marca de café, em desenvolvimento) e PRO X GYM (estágio, 2025). Quarteira, Algarve.">
+<link rel="canonical" href="https://lel1guy.github.io/">
+<meta name="theme-color" content="#f2ede2">
+<link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<meta property="og:url" content="https://lel1guy.github.io/">
+<meta property="og:image" content="https://lel1guy.github.io/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Vitor Vareiro — Identidade, conteúdo e site. Quarteira, Algarve.">
+<meta property="og:title" content="Vitor Vareiro · Identidade, conteúdo e site — Algarve">
+<meta property="og:description" content="Trabalho em identidade, conteúdo e site. No KWOON escolhi o nome, desenhei o logótipo e escrevi as regras da marca. Na Pro X Gym refiz o site e tratei dos conteúdos. Os números estão em cada caso.">
+<meta property="og:type" content="profile">
+<style>
+@font-face{font-family:"Russo One";src:url("assets/RussoOne-Regular.ttf") format("truetype");font-weight:400;font-display:swap}
+@font-face{font-family:"Roboto";src:url("assets/Roboto-Regular.ttf") format("truetype");font-weight:400;font-display:swap}
+@font-face{font-family:"Roboto";src:url("assets/Roboto-Medium.ttf") format("truetype");font-weight:500;font-display:swap}
+@font-face{font-family:"Roboto";src:url("assets/Roboto-Bold.ttf") format("truetype");font-weight:700;font-display:swap}
+:root{
+  --ink:#1e0e3f;
+  --accent:#80719e;
+  --cru:#f2ede2;
+  --cal:#e9e3d5;
+  --sans:"Roboto",system-ui,-apple-system,"Segoe UI","Helvetica Neue",Arial,sans-serif;
+  --pad:clamp(1.25rem,5vw,3rem);
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--cru);color:var(--ink);font-family:var(--sans);font-size:clamp(1rem,.95rem + .25vw,1.1rem);line-height:1.6}
+::selection{background:var(--ink);color:var(--cru)}
+a{color:var(--ink);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.18em}
+a:hover{text-decoration-color:var(--accent);text-decoration-thickness:2px}
+a:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:2px}
+img{max-width:100%;height:auto;display:block}
+.wrap{max-width:1120px;margin:0 auto;padding-inline:var(--pad)}
+.display{font-family:"Russo One",var(--sans);font-weight:400;text-transform:uppercase;line-height:1.02;letter-spacing:.015em;margin:0;text-wrap:balance}
+.kicker{margin:0 0 .75rem;font-size:.8rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase}
+.meta{margin:.6rem 0 0;font-size:.95rem;font-weight:500}
+header{padding-block:clamp(2.5rem,7vw,5.5rem) clamp(2rem,5vw,3.5rem)}
+header h1{font-size:clamp(3.1rem,11.5vw,7.2rem);overflow-wrap:anywhere}
+header .rule{width:min(220px,40%);height:0;border:0;border-top:3px solid var(--accent);margin:clamp(1.25rem,3vw,2rem) 0}
+header .tagline{margin:0;font-size:clamp(1.25rem,1rem + 1.3vw,1.8rem);font-weight:500;line-height:1.25;max-width:26ch;text-wrap:balance}
+header .contact{list-style:none;margin:clamp(1.5rem,4vw,2.5rem) 0 0;padding:0;font-size:.95rem}
+header .contact li{display:inline}
+header .contact li:not(:last-child)::after{content:"·";margin:0 .55rem;color:var(--ink)}
+@media (max-width:520px){
+  header .contact li{display:block}
+  header .contact li:not(:last-child)::after{content:none}
+}
+main section{border-top:2px solid var(--accent);padding-block:clamp(2.25rem,6vw,4.5rem)}
+h2{font-size:clamp(1.9rem,1.25rem + 3.6vw,3.3rem);margin-bottom:clamp(1.1rem,3vw,1.6rem);overflow-wrap:anywhere}
+#h-kwoon img{width:min(62vw,330px)}
+h3{font-size:1.1rem;font-weight:700;margin:0 0 .5rem;line-height:1.3}
+p{margin:0 0 1em;max-width:66ch;text-wrap:pretty}
+.lead{font-size:clamp(1.1rem,1rem + .5vw,1.3rem);line-height:1.5;font-weight:500;text-wrap:balance}
+.split{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);gap:clamp(1.5rem,5vw,4rem);align-items:start}
+@media (max-width:800px){.split{grid-template-columns:1fr}}
+.facts{margin:0;border-top:1px solid var(--ink)}
+.facts div{padding:.75rem 0;border-bottom:1px solid var(--ink)}
+.facts dt{font-size:.78rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;margin-bottom:.2rem}
+.facts dd{margin:0;font-size:.95rem}
+.facts dd + dd{margin-top:.3rem}
+.list{margin:0;padding-left:1.1rem}
+.list li{margin-bottom:.45rem}
+.constraints{list-style:none;margin:clamp(1.5rem,4vw,2.5rem) 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:var(--ink);border:1px solid var(--ink)}
+.constraints li{background:var(--cru);padding:1rem 1.1rem}
+.constraints b{display:block;font-size:clamp(1.05rem,1rem + .9vw,1.6rem);line-height:1.2;font-variant-numeric:tabular-nums}
+.constraints span{display:block;font-size:.85rem;margin-top:.25rem}
+@media (max-width:640px){.constraints{grid-template-columns:1fr}}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(1rem,2.5vw,2rem);margin-top:clamp(1.75rem,4vw,2.75rem)}
+@media (max-width:860px){.cards{grid-template-columns:1fr}}
+.card{border:1px solid var(--ink);padding:clamp(1rem,2.5vw,1.5rem)}
+.card .n{font-family:"Russo One",var(--sans);font-size:1rem;display:inline-block;border-bottom:2px solid var(--accent);padding-bottom:.2rem;margin-bottom:.85rem}
+.card p{font-size:.95rem;margin-bottom:.75em}
+.card p:last-child{margin-bottom:0}
+.swatches{list-style:none;margin:0 0 .9rem;padding:0;font-size:.9rem}
+.swatches li{display:flex;align-items:center;gap:.6rem;padding:.28rem 0}
+.swatches i{flex:none;width:1.05rem;height:1.05rem;border:1px solid var(--ink)}
+.logo-block{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(1.5rem,5vw,3.5rem);align-items:start;margin-top:clamp(2rem,5vw,3rem)}
+@media (max-width:800px){.logo-block{grid-template-columns:1fr}}
+.logo-card{border:1px solid var(--ink);padding:clamp(1.25rem,4vw,2.5rem)}
+.logo-card img{width:100%}
+.measure{list-style:none;padding:0;border-top:1px solid var(--ink);margin:0}
+.measure li{display:flex;justify-content:space-between;gap:1rem;padding:.5rem 0;border-bottom:1px solid var(--ink);font-size:.9rem}
+.measure b{font-variant-numeric:tabular-nums;white-space:nowrap}
+table{border-collapse:collapse;width:100%;max-width:640px;margin-top:clamp(1.25rem,3vw,2rem);font-size:.95rem}
+caption{text-align:left;font-size:.78rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;padding-bottom:.6rem}
+th,td{text-align:left;padding:.45rem .5rem .45rem 0;border-bottom:1px solid var(--ink)}
+thead th{border-bottom:2px solid var(--accent)}
+td.num{font-variant-numeric:tabular-nums;font-weight:700;white-space:nowrap}
+td:first-child,th:first-child{padding-left:.25rem}
+.stats{list-style:none;margin:clamp(1.5rem,4vw,2.25rem) 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:1rem}
+.stats li{border-top:2px solid var(--accent);padding-top:.6rem}
+.stats b{display:block;font-size:clamp(1.45rem,1.1rem + 1.6vw,2.3rem);line-height:1.05;font-variant-numeric:tabular-nums}
+.stats span{font-size:.85rem}
+.stats em{display:block;font-style:normal;font-size:.78rem;margin-top:.2rem;font-variant-numeric:tabular-nums}
+figure{margin:clamp(1.5rem,4vw,2.5rem) 0 0}
+#prox figure img{border:1px solid var(--ink)}
+figcaption{font-size:.85rem;margin-top:.6rem}
+.end-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(1.25rem,4vw,3rem)}
+@media (max-width:640px){.end-grid{grid-template-columns:1fr}}
+.cta{display:inline-block;margin-top:1rem;padding:.85rem 1.3rem;background:var(--ink);color:var(--cru);text-decoration:none;font-weight:700;font-size:.95rem;border:2px solid var(--ink)}
+.cta:hover{text-decoration-color:var(--cru)}
+.cta small{display:block;font-weight:400;opacity:.85}
+footer{padding-block:clamp(1.5rem,4vw,2.5rem);font-size:.82rem}
+footer p{max-width:none;margin:0}
+</style>
+</head>
+<body>
+
+<header class="wrap" id="topo">
+  <h1 class="display">VITOR VAREIRO</h1>
+  <hr class="rule">
+  <p class="tagline">Identidade, conteúdo e site.</p>
+  <ul class="contact">
+    <li><a href="mailto:vvareiro@gmail.com">vvareiro@gmail.com</a></li>
+    <li><a href="tel:+351934376997">+351 934 376 997</a></li>
+    <li>Quarteira, Algarve</li>
+  </ul>
+</header>
+
+<main class="wrap">
+
+  <section id="quem-sou" aria-labelledby="h-quem">
+    <h2 class="display" id="h-quem">QUEM SOU</h2>
+    <div class="split">
+      <div>
+        <p class="lead">Licenciado em Marketing (Universidade do Algarve, 2026).</p>
+        <p>Trabalho em identidade, conteúdo e site. No KWOON escolhi o nome, desenhei o logótipo e escrevi as regras da marca. Na Pro X Gym refiz o site e tratei dos conteúdos. Os números estão em cada caso.</p>
+        <p>Um cliente decide em três segundos. Uma equipa não tem tempo para ler nada com atenção. Um menu é olhado, não lido. Trabalho a contar com isso.</p>
+      </div>
+      <dl class="facts">
+        <div><dt>FERRAMENTAS</dt><dd>Design e vídeo: Inkscape · Krita · GIMP · DaVinci Resolve</dd><dd>Web e social: Wix · WordPress · Shopify · Meta Business Suite</dd></div>
+        <div><dt>IDIOMAS</dt><dd>Português nativo · Inglês C1 · Espanhol intermédio</dd></div>
+        <div><dt>COMO TRABALHO</dt><dd>Começo pelo que o negócio precisa de dizer, não pelo formato. Depois escrevo, desenho ou faço o site, publico e vejo o que mudou.</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section id="kwoon" aria-labelledby="h-kwoon">
+    <p class="kicker">CASO 1 · IDENTIDADE</p>
+    <h2 class="display" id="h-kwoon"><img src="assets/kwoon.png" width="2977" height="744" alt="KWOON"></h2>
+    <p class="meta">Marca de café de especialidade · projecto pessoal · em desenvolvimento · 2026</p>
+    <div class="split" style="margin-top:clamp(1.5rem,4vw,2.5rem)">
+      <div>
+        <p>O KWOON é um carrinho de café que quero abrir. Não comecei por um café: comecei pelo carrinho, e a loja vem depois. No Algarve há muitos cafés iguais, por isso a primeira decisão foi a marca: um nome, um logótipo, quatro cores e regras de uso.</p>
+        <p>A marca tem de funcionar em sítios muito diferentes: num carrinho de 1,00 × 0,70 × 0,90 m, num copo de 240 ml e num avatar de 24 px.</p>
+        <p>Daí saem as regras: uma forma que se lê a 24 px, cor chapada que aguente uma tinta de impressão e nada que dependa de gradientes.</p>
+        <p>Medi a cor antes de a fechar: 15,12 de contraste do texto sobre Cru, 3,77 para o acento. O acento chega a um contorno e nunca chega a uma letra — é por isso que nunca escreve.</p>
+      </div>
+      <div>
+        <p class="kicker" style="margin-bottom:.9rem">LIMITES DA MARCA</p>
+        <ul class="constraints" style="margin-top:0;grid-template-columns:1fr">
+          <li><b>1,00 × 0,70 × 0,90 m</b><span>envelope do carrinho</span></li>
+          <li><b>240 ml</b><span>copo — uma tinta</span></li>
+          <li><b>24 px</b><span>avatar — lê ou não lê</span></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="cards">
+      <article class="card">
+        <span class="n">01</span>
+        <h3>Nome</h3>
+        <p>Escolhi KWOON porque gostei do som, do aspeto e da etimologia: diz-se «kuan», cinco letras, e é a palavra cantonesa para o sítio onde se treina.</p>
+        <p>Nome fechado em dezembro de 2026.</p>
+      </article>
+      <article class="card">
+        <span class="n">02</span>
+        <h3>Cor</h3>
+        <ul class="swatches">
+          <li><i style="background:#1e0e3f"></i><span>#1e0e3f tinta — todo o texto</span></li>
+          <li><i style="background:#80719e"></i><span>#80719e acento — só forma · contorno do grão</span></li>
+          <li><i style="background:#f2ede2"></i><span>#f2ede2 Cru — corpo do carrinho · papel</span></li>
+          <li><i style="background:#e9e3d5"></i><span>#e9e3d5 Cal — material</span></li>
+        </ul>
+        <p>Os contrastes foram medidos: tinta sobre Cru 15,12; acento sobre Cru 3,77, que serve para forma e não para texto; violeta sobre fundo escuro 1,06–1,45, não se lê.</p>
+      </article>
+      <article class="card">
+        <span class="n">03</span>
+        <h3>Logótipo</h3>
+        <p>O nome está em Super Bopstar, cinco letras redondas. A 24 px ainda se lê; o N é a letra mais fraca.</p>
+        <p>O texto corrido usa uma sans neutra.</p>
+        <p>Cada O leva um grão de café vazado em Cru e contornado a acento: o café entrou dentro da palavra e não há símbolo separado.</p>
+      </article>
+    </div>
+
+    <div class="logo-block">
+      <figure style="margin:0">
+        <div class="logo-card">
+          <img src="assets/kwoon.png" width="2977" height="744" alt="Logótipo KWOON v2: letras redondas em tinta, com um grão de café dentro de cada O.">
+        </div>
+        <figcaption>Logótipo v2 · desenho próprio · 22-12-2026 · em desenvolvimento</figcaption>
+      </figure>
+      <div>
+        <h3>O SISTEMA</h3>
+        <p>KWOON em letras redondas, os dois O encostados, cada um com um grão de café vazado em Cru e contornado a acento.</p>
+        <p>Diz-se numa sílaba e cabe num bloco de 4 : 1. Serve para um copo de 40 mm, um autocolante e um avatar de 24 px. O grão é o café; o acento entra só como forma.</p>
+        <ul class="measure">
+          <li><span>Proporção do bloco</span><b>4,0 : 1</b></li>
+          <li><span>Leitura a 24 px</span><b>lê KWOON</b></li>
+          <li><span>Grão a 40 mm</span><b>1,9 × 4,0 mm</b></li>
+          <li><span>Contorno do acento a 40 mm</span><b>≈ 0,4 mm</b></li>
+          <li><span>Limite da tampografia</span><b>~0,5 mm</b></li>
+        </ul>
+        <p style="font-size:.9rem;margin-top:.9rem">Nome, cor e logótipo fechados. Falta a prova impressa: copo de 240 ml e painel do carrinho. O contorno do acento (~0,4 mm a 40 mm) fica no limite da tampografia (~0,5 mm).</p>
+      </div>
+    </div>
+
+    <figure>
+      <img src="assets/kwoon-maquetes.png" width="864" height="1152" loading="lazy" alt="Seis maquetas do KWOON: copo de papel com manga kraft, autocolante, saco de lona, cartão com foto de grãos, saco de café e disposição dos materiais em cima da mesa.">
+      <figcaption>Maquetas de aplicação: copo, saco de lona, embalagem de café, cartão e autocolante. Imagem digital, ainda sem prova impressa.</figcaption>
+    </figure>
+
+    <table>
+      <caption>Contraste medido</caption>
+      <thead>
+        <tr><th scope="col">Par</th><th scope="col">Contraste</th><th scope="col">Veredicto</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>tinta sobre Cru</td><td class="num">15,12</td><td>texto</td></tr>
+        <tr><td>tinta sobre Cal</td><td class="num">13,79</td><td>texto</td></tr>
+        <tr><td>tinta no copo branco</td><td class="num">16,08</td><td>texto, uma tinta</td></tr>
+        <tr><td>acento sobre Cru</td><td class="num">3,77</td><td>forma, nunca texto</td></tr>
+        <tr><td>Cru contra Cal</td><td class="num">1,10</td><td>não separa: uma cor por objecto</td></tr>
+        <tr><td>violeta sobre escuro</td><td class="num">1,06–1,45</td><td>banido: o fundo é claro</td></tr>
+      </tbody>
+    </table>
+    <p style="font-size:.9rem;margin-top:1rem">Três regras: o fundo é claro; o acento nunca escreve; uma cor por objecto (Cru no carrinho, Cal no papel).</p>
+  </section>
+
+  <section id="prox" aria-labelledby="h-prox">
+    <p class="kicker">CASO 2 · RESULTADO MEDIDO</p>
+    <h2 class="display" id="h-prox">PRO X GYM</h2>
+    <p class="meta">Estágio curricular · Maio–Julho 2025</p>
+    <div class="split" style="margin-top:clamp(1.5rem,4vw,3rem)">
+      <div>
+        <p><strong>O que estava mal:</strong> o site estava desactualizado, não tinha loja online nem plano de conteúdos. E o número de aulas por mês aparecia como 337 numa secção e 372 noutra.</p>
+        <p><strong>O que fiz:</strong> redesenhei o site no Wix — as 13 páginas, seis antigas e sete novas —, montei a loja online para aulas e planos, tratei do SEO e deixei a andar um plano de conteúdos com a cobertura dos eventos.</p>
+        <p>Não sabia Meta Analytics nem Wix. Aprendi os dois a fazer este trabalho.</p>
+        <p><strong>Como medi:</strong> os números saem do Meta Business Suite. Cada métrica tem o seu intervalo porque os relatórios foram exportados em datas diferentes.</p>
+        <p><strong>O que mudou:</strong></p>
+      </div>
+      <div>
+        <ul class="stats" style="margin:0">
+          <li><b>230 895</b><span>visualizações · +35,3%</span><em>26/05–03/09</em></li>
+          <li><b>387</b><span>interacções · +29%</span><em>26/05–15/07</em></li>
+          <li><b>2 457</b><span>visitas · +12,1%</span><em>26/05–15/07</em></li>
+          <li><b>194</b><span>novos seguidores · +15,5%</span><em>26/05–17/07</em></li>
+        </ul>
+        <p style="font-size:.8rem;margin:1rem 0 0">Meta Business Suite, maio–julho 2025 · cada métrica no seu intervalo · variação face ao período anterior.</p>
+      </div>
+    </div>
+
+    <figure>
+      <img src="assets/proxgym.jpg" width="1660" height="1405" loading="lazy" alt="Antes e depois das 13 páginas do site do PRO X GYM: seis páginas antigas na fila de cima, sete redesenhadas na de baixo.">
+      <figcaption>Antes e depois: as 13 páginas do site. O domínio foi desactivado depois do estágio; versão final arquivada em web.archive.org (set. 2025).</figcaption>
+    </figure>
+  </section>
+
+  <section id="contacto" aria-labelledby="h-contacto">
+    <h2 class="display" id="h-contacto">CONTACTO</h2>
+    <div class="end-grid">
+      <div>
+        <h3>O que faço</h3>
+        <ul class="list">
+          <li>Identidade visual: nome, logótipo, cor e tipografia, com regras de uso num ficheiro que a gráfica usa.</li>
+          <li>Conteúdo para Instagram e Facebook: calendário, textos e imagens, publicados e medidos.</li>
+          <li>Sites e lojas online: Wix, WordPress ou Shopify — páginas, SEO básico e loja pronta a receber encomendas.</li>
+          <li>Impressão e vídeo: menus, cartazes, embalagens e autocolantes; edição no DaVinci Resolve.</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Como trabalho</h3>
+        <p>Primeira versão numa semana. Duas rondas de alterações incluídas. O preço fica combinado antes de começar.</p>
+      </div>
+    </div>
+    <p style="margin-top:1.5rem">
+      <a href="mailto:vvareiro@gmail.com">vvareiro@gmail.com</a> · <a href="tel:+351934376997">+351 934 376 997</a>
+    </p>
+    <a class="cta" href="portfolio-vitor-vareiro-2027.pdf" download>Portfólio — PDF <small>9 páginas A4</small></a>
+  </section>
+
+</main>
+
+<footer class="wrap">
+  <p>Vitor Vareiro · actualizado a 28-12-2026</p>
+</footer>
+
+</body>
+</html>
